@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.spec
+*.pt
+build/
+research/data/
+research/results/
+research/runtime/
+research/configs/
+research/reports/*
+!research/reports/dataset.json
+*.docx
+*.pdf
+*.log
+*.env

@@ -1,0 +1,51 @@
+{
+  "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/homeobjects-3K.zip",
+  "archive_sha256": "2ea51e983145a5c2329a8a48155103c80aded7efff017e7781c4741d54569b0b",
+  "seed": 42,
+  "classes": [
+    "bed",
+    "sofa",
+    "chair",
+    "table",
+    "wardrobe"
+  ],
+  "splits": {
+    "train": {
+      "images": 2016,
+      "objects": {
+        "bed": 124,
+        "table": 2232,
+        "chair": 1916,
+        "sofa": 1838,
+        "wardrobe": 434
+      },
+      "background_images": 123
+    },
+    "val": {
+      "images": 404,
+      "objects": {
+        "bed": 35,
+        "sofa": 387,
+        "table": 470,
+        "wardrobe": 84,
+        "chair": 353
+      },
+      "background_images": 30
+    },
+    "test": {
+      "images": 269,
+      "objects": {
+        "sofa": 247,
+        "table": 328,
+        "chair": 244,
+        "wardrobe": 59,
+        "bed": 13
+      },
+      "background_images": 23
+    }
+  },
+  "duplicate_groups": 34,
+  "largest_group": 2,
+  "rejected": [],
+  "limitation": "Pixel and dHash grouping reduces duplicate leakage; it does not establish scene-level independence or prove absence of pretraining overlap."
+}

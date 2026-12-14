@@ -1,0 +1,7 @@
+# GPU runtime: install torch/torchvision from the CUDA index first (see README).
+torch==2.7.1
+torchvision==0.22.1
+ultralytics>=8.3.0,<9
+PySide6>=6.8,<7
+Pillow>=11,<13
+PyYAML>=6,<7
